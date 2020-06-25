@@ -1,5 +1,5 @@
 # Welcome to the Embassy!
-On this page, there are links to implementations of this project in other languages.
+On this page, there are links to implementations of the Mashov API Client in other languages.
 
 | Language | Project Link |
 |----------|--------------|
